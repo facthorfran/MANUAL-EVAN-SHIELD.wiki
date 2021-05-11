@@ -2,7 +2,7 @@
 
 
 ***
-La información recogida en el siguiente manual de usuario está dirigida al personal técnico que gestiona los sistemas informáticos de la empresa que haya contratado los servicios Evan Shield Cloud a través de la Consola, sitio donde se producirá la detección de amenazas, el monitoreo de la seguridad, la respuesta a incidentes y el cumplimiento normativo. Se podrá usar para monotirear puntos finales, servicios en la nube y contenedores así como para agregar y analizar datos de fuentes externas ofreciendo las siguientes capacidades:
+La información recogida en el siguiente manual de usuario está dirigida al personal técnico que gestiona los sistemas informáticos de la empresa que haya contratado los servicios Evan Shield Cloud a través de la Consola, sitio donde se producirá la detección de amenazas, el monitoreo de la seguridad, la respuesta a incidentes y el cumplimiento normativo. Se podrá usar para monitorear puntos finales, servicios en la nube y contenedores así como para agregar y analizar datos de fuentes externas ofreciendo las siguientes capacidades:
 
 > > 1. Recolección de datos de log.
 > > 1. Supervisión de la integridad de los archivos.
