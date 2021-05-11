@@ -13,15 +13,15 @@ Los requisitos de memoria y CPU del agente Evan Shield son insignificantes, ya q
 
 1. Cómo funciona
 
-* > Recolección de registros de log
-* > Análisis
-* > Alerta
+* 1.1 Recolección de registros de log
+* 1.2 Análisis
+* 1.3 Alerta
 
 2. Cómo recopilar registros log de Windows
 
-* > Registro de eventos de Windows frente a canal de eventos de Windows
-* > Supervisar registro de eventos de Windows con Evan Shield
-* > Supervisar el canal de eventos de Windows con Evan Shield
+* 2.1 Registro de eventos de Windows frente a canal de eventos de Windows
+* 2.2 Supervisar registro de eventos de Windows con Evan Shield
+* 2.3 Supervisar el canal de eventos de Windows con Evan Shield
 
 
 
