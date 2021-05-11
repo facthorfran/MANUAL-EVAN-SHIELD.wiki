@@ -1,0 +1,1 @@
+**Recolección de datos de Log**
