@@ -23,5 +23,23 @@ Los requisitos de memoria y CPU del agente Evan Shield son insignificantes, ya q
 * 2.2 Supervisar registro de eventos de Windows con Evan Shield
 * 2.3 Supervisar el canal de eventos de Windows con Evan Shield
 
+### 3. Configuración
 
+* 3.1 Uso básico
+* 3.2 Monitoreo de registros usando patrones comodín para nombres de archivos
+* 3.3 Monitoreo de registros basados en fechas
+* 3.4 Usando variables de entorno
+* 3.5 Usando múltiples salidas
+
+### 4. Preguntas más frecuentes
+
+* 4.1 ¿Se analizan los registros de log de cada agente?
+* 4.2 ¿Con qué frecuencia monitorea el administrador los registros log?
+* 4.3 ¿Cuánto tiempo se almacenan los registros log en el servidor?
+* 4.4 ¿Cómo me ayuda esto con el cumplimiento normativo?
+* 4.5 ¿Cómo es el uso de la CPU en los agentes?
+* 4.6 ¿De dónde Evan Shield obtiene los mensajes de registro log?
+* 4.7 ¿puede firewall, VPN, enviar registros log de autenticación a Evan Shield?
+* 4.8 ¿Qué información debería extraer Evan Shield de mis registros de logs?
+* 4.9 ¿Puedo ignorar eventos que no son importantes?
 
